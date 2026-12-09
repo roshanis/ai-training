@@ -1,10 +1,29 @@
-# Slides source
+# Course and slides build source
 
-The lecture slides are built from `course.py` (the course content) by `build_decks.js`.
+Everything in this repository is generated from one source of truth: [`course.py`](course.py).
 
-1. Export the content: `python3 -c "import course, json; json.dump([{k: w.get(k) for k in ['n','title','summary','objectives','ideas','days','deliverable','checks','office']} for w in course.WEEKS], open('weeks.json','w'), ensure_ascii=False)"`
-2. `npm install`
-3. `node build_decks.js <output folder>` writes one PowerPoint file per week.
-4. Export each file to PDF, for example with LibreOffice: `soffice --headless --convert-to pdf *.pptx`.
+## Rebuild all Markdown docs and lecture PDFs
 
-The slides use the Inter font.
+From the repository root:
+
+```sh
+python3 slides-source/build_course.py
+```
+
+This checks consistency (every Explain-it concept and guide link), regenerates all Markdown files (`README.md`, `syllabus.md`, `schedule.md`, `resources.md`, `explain-it-checklist.md`, `lectures/*/README.md`, `psets/*.md`, `final-project/README.md`, and `claude-project/01..05`), writes `slides-source/weeks.json`, and renders all 9 lecture slide PDFs (Optional Week 0 + Weeks 1 to 8) via headless Google Chrome / Chromium.
+
+To regenerate only the Markdown files and `weeks.json` without rendering PDFs:
+
+```sh
+python3 slides-source/build_course.py --no-pdf
+```
+
+## Optional: build editable PowerPoint (`.pptx`) decks
+
+```sh
+cd slides-source
+npm install
+node build_decks.js dist
+```
+
+The slides use the Inter font (falling back to the system sans-serif font when Inter is not installed).
