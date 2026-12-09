@@ -1,10 +1,10 @@
 # Lecture 2: How language models work
 
-Tokens, next-token prediction, embeddings, attention, how assistants are made, and why they make things up. The week ends with his first talk.
+Tokens, next-token prediction, embeddings, attention, how assistants are made, and why they make things up. The week ends with your first talk.
 
 ## Learning goals
 
-By Saturday, Prashant can:
+By Saturday, you can:
 
 1. Explain tokens and why they drive cost and limits.
 2. Explain how a model writes a whole answer one token at a time.
@@ -14,14 +14,14 @@ By Saturday, Prashant can:
 
 ## Lecture
 
-Slides: [Week2_How_language_models_work.pdf](Week2_How_language_models_work.pdf). Go through them at the start of the week. The main ideas:
+Slides: [Week2_How_language_models_work.pdf](Week2_How_language_models_work.pdf). Go through them at the start of the week. The main ideas and key notes:
 
-- **Tokens**
-- **Next-token prediction**
-- **Embeddings and attention**
-- **From text-predictor to assistant**
-- **Context window and temperature**
-- **Why models make things up**
+- **Tokens:** Tokens are the unit of cost and of memory. Hindi and other Indian languages often take more tokens for the same meaning, so they cost more.
+- **Next-token prediction:** That is all an LLM does. Everything else — being helpful, following instructions — comes from how it was trained.
+- **Embeddings and attention:** A transformer is a stack of attention layers plus small networks. All five assistants are transformers.
+- **From text-predictor to assistant:** The base model only continues text. Fine-tuning on conversations teaches it to answer. Feedback teaches it which answers people prefer.
+- **Context window and temperature:** This explains why a chatbot forgets the start of a long chat, and why the same question gets different answers.
+- **Why models make things up:** Giving the model the facts is the idea behind RAG in week 5.
 
 ## Readings and videos
 
@@ -30,4 +30,4 @@ Slides: [Week2_How_language_models_work.pdf](Week2_How_language_models_work.pdf)
 - Karpathy, [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI). It runs over 3 hours: the first hour this week, the rest by week 4.
 - Python for Everybody, chapters 4 and 5.
 
-Problem set: [Problem set 2](../../psets/pset2.md) · [Schedule](../../schedule.md) · [Syllabus](../../syllabus.md)
+Problem set: [Problem set 2](../../psets/pset2.md) · [Guides](../../guides/README.md) · [Schedule](../../schedule.md) · [Syllabus](../../syllabus.md)

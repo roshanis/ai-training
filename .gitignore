@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 weeks.json
 *.pptx
+slides-source/dist/
