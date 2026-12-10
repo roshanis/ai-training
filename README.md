@@ -2,7 +2,7 @@
 
 An 8-week course (plus an optional Week 0 setup prep) that starts with how large language models work and ends with an AI app built, tested and put online. Written for someone who knows databases and business well, has not coded in a while, and is new to Python.
 
-**Instructor:** Roshan · **First student:** Prashant · **Format:** Optional Week 0 (~7.5 h) + 8 core weeks, Monday to Saturday, ~11.5 hours a week, Sundays off
+**Instructor:** Roshan · **Format:** Optional Week 0 (~7.5 h) + 8 core weeks, Monday to Saturday, ~11.5 hours a week, Sundays off
 
 ## Course pages
 
