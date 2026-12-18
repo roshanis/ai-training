@@ -6,11 +6,12 @@ Optional self-paced prep (~7.5 hours) before Week 1: set up your Mac, VS Code, P
 
 Before Week 1 starts, you can:
 
-1. Navigate macOS Terminal, install Python 3.12, and run scripts in VS Code.
-2. Download Claude Antigravity and Codex App  
-3. Use Git and GitHub locally (status, diff, add, commit, push) with a safe .gitignore.
-4. Tell apart chat apps, APIs, and AI coding CLIs (Claude Code, Codex, Cortex, Antigravity).
-5. Explain model tiers (budget vs. flagship), data privacy basics, and subscription vs. API billing.
+1. Navigate macOS Terminal
+2. Download Claude Antigravity and Codex App
+3. Download homebrew, install Python 3.12, and  VS Code.
+4. Use Git and GitHub locally (status, diff, add, commit, push) with a safe .gitignore.
+5. Tell apart chat apps, APIs, and AI coding CLIs (Claude Code, Codex, Cortex, Antigravity).
+6. Explain model tiers (budget vs. flagship), data privacy basics, and subscription vs. API billing.
 
 ## Lecture
 
